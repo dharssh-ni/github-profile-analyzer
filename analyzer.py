@@ -2,7 +2,7 @@ import requests
 
 username = input("Enter GitHub username: ")
 
-token = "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"
+token = ""
 
 url = f"https://api.github.com/users/{username}"
 
